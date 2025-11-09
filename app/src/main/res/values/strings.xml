@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Fined</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="expenses">Gastos</string>
+    <string name="goals">Metas</string>
+    <string name="rewards">Recompensas</string>
+    <string name="balance">Balance</string>
+    <string name="total_expenses">Gastos Totales</string>
+    <string name="savings">Ahorros</string>
+    <string name="add_expense">Agregar Gasto</string>
+    <string name="add_goal">Agregar Meta</string>
+    <string name="expense_name">Nombre del gasto</string>
+    <string name="expense_amount">Monto</string>
+    <string name="expense_category">Categoría</string>
+    <string name="goal_name">Nombre de la meta</string>
+    <string name="goal_target">Objetivo</string>
+    <string name="goal_current">Actual</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="points">Puntos</string>
+    <string name="level">Nivel</string>
+    <string name="achievements">Logros</string>
+</resources>
